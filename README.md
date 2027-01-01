@@ -7,21 +7,21 @@ Wallpapers of soft, overlapping orbs in every [Catppuccin](https://catppuccin.co
 ## Finding a wallpaper
 
 ```
-Exports/Mauve/<Width>x<Height>/wallpaper_<flavor>_<background>.png
+Exports/<Accent>/<Width>x<Height>/wallpaper_<flavor>_<background>.png
 ```
 
-Only the Mauve exports are in this repo, because the full set is about 15 GB. Mauve alone is about 1 GB, so download single files instead of cloning.
+The full set is about 15 GB, so download single files instead of cloning.
 
 ### Accents
 
-Previews use Mocha `base`. Mauve links to its exports, and the other accents are available as shaders in [`src`](src).
+Click one to open its folder. Previews use Mocha `base`.
 
 | | | | |
 |:-:|:-:|:-:|:-:|
-| ![Rosewater](assets/accent_rosewater.png)<br>Rosewater | ![Flamingo](assets/accent_flamingo.png)<br>Flamingo | ![Pink](assets/accent_pink.png)<br>Pink | [![Mauve](assets/accent_mauve.png)<br>Mauve](Exports/Mauve) |
-| ![Red](assets/accent_red.png)<br>Red | ![Maroon](assets/accent_maroon.png)<br>Maroon | ![Peach](assets/accent_peach.png)<br>Peach | ![Yellow](assets/accent_yellow.png)<br>Yellow |
-| ![Green](assets/accent_green.png)<br>Green | ![Teal](assets/accent_teal.png)<br>Teal | ![Sky](assets/accent_sky.png)<br>Sky | ![Sapphire](assets/accent_sapphire.png)<br>Sapphire |
-| ![Blue](assets/accent_blue.png)<br>Blue | ![Lavender](assets/accent_lavender.png)<br>Lavender |  |  |
+| [![Rosewater](assets/accent_rosewater.png)<br>Rosewater](Exports/Rosewater) | [![Flamingo](assets/accent_flamingo.png)<br>Flamingo](Exports/Flamingo) | [![Pink](assets/accent_pink.png)<br>Pink](Exports/Pink) | [![Mauve](assets/accent_mauve.png)<br>Mauve](Exports/Mauve) |
+| [![Red](assets/accent_red.png)<br>Red](Exports/Red) | [![Maroon](assets/accent_maroon.png)<br>Maroon](Exports/Maroon) | [![Peach](assets/accent_peach.png)<br>Peach](Exports/Peach) | [![Yellow](assets/accent_yellow.png)<br>Yellow](Exports/Yellow) |
+| [![Green](assets/accent_green.png)<br>Green](Exports/Green) | [![Teal](assets/accent_teal.png)<br>Teal](Exports/Teal) | [![Sky](assets/accent_sky.png)<br>Sky](Exports/Sky) | [![Sapphire](assets/accent_sapphire.png)<br>Sapphire](Exports/Sapphire) |
+| [![Blue](assets/accent_blue.png)<br>Blue](Exports/Blue) | [![Lavender](assets/accent_lavender.png)<br>Lavender](Exports/Lavender) |  |  |
 
 ### Resolutions
 
